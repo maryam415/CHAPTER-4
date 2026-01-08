@@ -21,3 +21,4 @@ After all processes finish, it prints “List processing complete” and the tot
 **MULTITHREADING.PY**
 This program tries to perform the same heavy calculation using multithreading, but because the function is called directly instead of being passed as a target, the computation runs sequentially.
 It still prints “List processing complete” and the total time taken, showing how threads are intended to manage parallel tasks.
+# CHAPTER-4
